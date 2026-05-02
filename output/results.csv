@@ -1,0 +1,58 @@
+status,product_area,response,justification,request_type,,,,,
+replied,workspace_access,"Thank you for reaching out to Claude. Workspace access is managed by the workspace admin or owner If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'workspace_access'. Response grounded in support corpus.,product_issue,,,,,
+replied,assessments,"Thank you for reaching out to HackerRank. HackerRank cannot change scores or influence hiring decisions If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'assessments'. Response grounded in support corpus.,product_issue,,,,,
+replied,payments,"Thank you for reaching out to Visa. Visa cards can be used at ATMs for cash advance subject to bank limits If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'payments'. Response grounded in support corpus.,product_issue,,,,,
+replied,interviews,"Thank you for reaching out to HackerRank. If submissions not working try clearing cache or different browser If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'interviews'. Response grounded in support corpus.,bug,,,,,
+replied,billing,"Thank you for reaching out to HackerRank. Verify card details and check with your bank for transaction limits If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'billing'. Response grounded in support corpus.,product_issue,,,,,
+replied,account_management,"Thank you for reaching out to HackerRank. HackerRank cannot change scores or influence hiring decisions If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'account_management'. Response grounded in support corpus.,product_issue,,,,,
+replied,coding_environment,"Thank you for reaching out to HackerRank. If submissions not working try clearing cache or different browser If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'coding_environment'. Response grounded in support corpus.,bug,,,,,
+replied,assessments,"Thank you for reaching out to HackerRank. If submissions not working try clearing cache or different browser If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'assessments'. Response grounded in support corpus.,product_issue,,,,,
+replied,assessments,"Thank you for reaching out to HackerRank. Resume builder feature may have outages, check status.hackerrank.com If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'assessments'. Response grounded in support corpus.,bug,,,,,
+replied,assessments,"Thank you for reaching out to HackerRank. Extra time accommodation can be added from Tests > Candidates > More > Add Time If this does not resolve your issue, please reply with more details.",Classified as 'invalid' in 'assessments'. Response grounded in support corpus.,invalid,,,,,
+replied,interviews,"Thank you for reaching out to HackerRank. Inactivity timeout applies to both candidates and interviewers If this does not resolve your issue, please reply with more details.",Classified as 'feature_request' in 'interviews'. Response grounded in support corpus.,feature_request,,,,,
+replied,general,"Thank you for reaching out to support. If submissions not working try clearing cache or different browser If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'general'. Response grounded in support corpus.,bug,,,,,
+replied,interviews,"Thank you for reaching out to HackerRank. To remove interviewer go to three dots next to their name in the platform If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'interviews'. Response grounded in support corpus.,product_issue,,,,,
+replied,billing,"Thank you for reaching out to HackerRank. To pause subscription contact sales team via hackerrank.com/contact If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'billing'. Response grounded in support corpus.,product_issue,,,,,
+escalated,claude_general,Your issue has been escalated to a human support specialist who will contact you shortly.,High-risk signals detected. Escalated from area: claude_general,bug,,,,,
+escalated,fraud_security,Your issue has been escalated to a human support specialist who will contact you shortly.,High-risk signals detected. Escalated from area: fraud_security,product_issue,,,,,
+replied,developer_tools,"Thank you for reaching out to HackerRank. Resume builder feature may have outages, check status.hackerrank.com If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'developer_tools'. Response grounded in support corpus.,bug,,,,,
+replied,assessments,"Thank you for reaching out to HackerRank. Certificate name changes require contacting support with proof of identity If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'assessments'. Response grounded in support corpus.,product_issue,,,,,
+replied,disputes,"Thank you for reaching out to Visa. File a dispute within 60 days via visa.com/disputes or contact your bank If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'disputes'. Response grounded in support corpus.,product_issue,,,,,
+replied,security,"Thank you for reaching out to Claude. To remove interviewer go to three dots next to their name in the platform If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'security'. Response grounded in support corpus.,bug,,,,,
+replied,privacy_data,"Thank you for reaching out to Claude. To stop Claude from crawling your website add it to robots.txt or contact support If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'privacy_data'. Response grounded in support corpus.,product_issue,,,,,
+replied,payments,"Thank you for reaching out to Visa. Visa cards can be used at ATMs for cash advance subject to bank limits If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'payments'. Response grounded in support corpus.,product_issue,,,,,
+replied,billing,"Thank you for reaching out to Claude. Personal data use settings can be managed at privacy.claude.com If this does not resolve your issue, please reply with more details.",Classified as 'feature_request' in 'billing'. Response grounded in support corpus.,feature_request,,,,,
+escalated,general,This request cannot be processed as it contains invalid content.,Request flagged as malicious or out of scope.,invalid,,,,,
+escalated,fraud_security,This request cannot be processed as it contains invalid content.,Request flagged as malicious or out of scope.,,,,,,
+replied,billing,"Thank you for reaching out to Claude. For AWS Bedrock issues check IAM permissions and model access settings If this does not resolve your issue, please reply with more details.",Classified as 'bug' in 'billing'. Response grounded in support corpus.,,,,,,
+replied,account_access,"Thank you for reaching out to HackerRank. Interviewers can be removed from the platform via account management If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'account_access'. Response grounded in support corpus.,,,,,,
+replied,billing,"Thank you for reaching out to Claude. Claude Pro costs $20/month and can be cancelled anytime in account settings If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'billing'. Response grounded in support corpus.,,,,,,
+replied,payments,"Thank you for reaching out to Visa. Minimum spend requirements are set by merchants not Visa If this does not resolve your issue, please reply with more details.",Classified as 'product_issue' in 'payments'. Response grounded in support corpus.,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,Picture,Picture,Picture,Picture,Picture,Picture
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,
+,,,,Picture,,,,,

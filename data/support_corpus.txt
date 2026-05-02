@@ -1,0 +1,41 @@
+# HackerRank Support Corpus
+login: To reset your password visit hackerrank.com/forgot_password
+account: Account deletion requires setting a password first via forgot password flow
+test: Tests remain active indefinitely unless a start and end time is set
+assessment: To reschedule an assessment contact the recruiter who sent the invite
+time: Extra time accommodation can be added from Tests > Candidates > More > Add Time
+score: HackerRank cannot change scores or influence hiring decisions
+subscription: To pause subscription contact sales team via hackerrank.com/contact
+inactivity: Inactivity timeout applies to both candidates and interviewers
+remove_user: To remove interviewer go to three dots next to their name in the platform
+resume: Resume builder feature may have outages, check status.hackerrank.com
+certificate: Certificate name changes require contacting support with proof of identity
+submissions: If submissions not working try clearing cache or different browser
+compatible: For compatibility issues ensure zoom and camera permissions are enabled
+infosec: For InfoSec compliance forms contact enterprise team at hackerrank.com/contact
+apply: Apply tab visibility depends on account permissions and job posting status
+interviewer: Interviewers can be removed from the platform via account management
+
+# Claude Support Corpus
+billing: Claude Pro costs $20/month and can be cancelled anytime in account settings
+api: API keys are available at console.anthropic.com
+data: Conversation data retention and deletion available at privacy.claude.com
+delete_conversation: To delete a conversation click the conversation name then select Delete
+workspace: Workspace access is managed by the workspace admin or owner
+crawl: To stop Claude from crawling your website add it to robots.txt or contact support
+bedrock: For AWS Bedrock issues check IAM permissions and model access settings
+lti: Claude LTI integration for education available via claude.ai/education
+privacy: Personal data use settings can be managed at privacy.claude.com
+security: Security vulnerabilities should be reported via anthropic.com/security
+
+# Visa Support Corpus
+fraud: Call Visa India at 000-800-100-1219 immediately to report fraud or stolen card
+stolen: Report stolen card immediately at 000-800-100-1219 or globally +1 303 967 1090
+dispute: File a dispute within 60 days via visa.com/disputes or contact your bank
+identity_theft: Contact your bank immediately, file police report, freeze your credit
+payment_failed: Verify card details and check with your bank for transaction limits
+minimum_spend: Minimum spend requirements are set by merchants not Visa
+cash: Visa cards can be used at ATMs for cash advance subject to bank limits
+blocked: If card is blocked abroad call your issuing bank immediately
+travellers_cheque: For stolen Citicorp cheques call 1-800-645-6556 Mon-Fri
+international: Notify your bank before international travel to avoid blocks
